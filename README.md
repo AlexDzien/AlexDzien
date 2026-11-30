@@ -4,6 +4,17 @@ Tworzę aplikacje i automatyzacje dla sprzedaży, marketingu i operacji. Łącz�
 
 I build business automation and full-stack tools for sales, marketing, and operations. The projects below combine APIs, operational rules, and interfaces that make results and exceptions traceable.
 
+## Podgląd aplikacji
+
+[![All Day OS z procesem od klienta do płatności](https://raw.githubusercontent.com/AlexDzien/all-day-os/main/docs/images/all-day-os-dashboard.png)](https://github.com/AlexDzien/all-day-os#zrzuty-ekranu)
+
+**All Day OS** · Pulpit CRM i ERP z widokiem procesu sprzedaży od kontaktu do rozliczenia. [Pulpit i oferty](https://github.com/AlexDzien/all-day-os#zrzuty-ekranu)
+
+| Lokalny CRM sprzedażowy | LayerLab |
+| --- | --- |
+| [![Kolejka kontaktów i statusy klientów w lokalnym CRM](https://raw.githubusercontent.com/AlexDzien/all-day-it-local-crm/main/docs/images/all-day-it-crm-dashboard.png)](https://github.com/AlexDzien/all-day-it-local-crm#zrzuty-ekranu) | [![Parametry i orientacyjna cena wydruku w LayerLab](https://raw.githubusercontent.com/AlexDzien/layerlab-3d-print-store/main/docs/images/layerlab-configurator.png)](https://github.com/AlexDzien/layerlab-3d-print-store#zrzuty-ekranu) |
+| Oddzwanianie, aktywne szanse i wyniki na przykładowych rekordach. | Konfigurator druku 3D z orientacyjną wyceną. |
+
 ## Projekty
 
 | Projekt | Co pokazuje | Zakres publiczny |
