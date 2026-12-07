@@ -34,8 +34,16 @@ I build business automation and full-stack tools for sales, marketing, and opera
 | [Generator raportów](https://github.com/AlexDzien/desktop-report-generator) | Lokalna aplikacja Tauri do przygotowania i wydruku raportów Google Ads | Kod aplikacji i instrukcja uruchomienia |
 | [Flicksy](https://github.com/AlexDzien/flicksy-recommendation-engine) | Wyjaśnialne rekomendacje z ocen, tierlisty i historii zwiastunów | Kod silnika i testy |
 | [LayerLab](https://github.com/AlexDzien/layerlab-3d-print-store) | Wielojęzyczny katalog druku 3D, koszyk i kalkulator wyceny | Kod prototypu i instrukcja uruchomienia |
+| [Sklep z konfiguratorem frontów](https://github.com/AlexDzien/configurable-catalog-store) | Wielojęzyczny katalog, fronty na wymiar i dwa przebiegi koszyka | Studium przypadku prototypu |
+| [Automatyzacja dokumentów](https://github.com/AlexDzien/document-workflow-automation) | Generowanie DOCX i PDF z szablonów oraz kontrola zmian i układu | Studium przypadku procesu dokumentowego |
 
 **Technologie:** Python, FastAPI, TypeScript, React, Node.js, SQLite, REST, WebSocket, n8n, WordPress, Meta, SMTP/IMAP i integracje modeli AI.
+
+## Schematy działania
+
+[![Sklep z konfiguratorem frontów, od wyboru wariantu do zamówienia testowego lub wyceny](https://raw.githubusercontent.com/AlexDzien/configurable-catalog-store/main/docs/images/catalog-order-and-quote.png)](https://github.com/AlexDzien/configurable-catalog-store#schemat-działania)
+
+[![Generator raportów, od formularza podsumowania kampanii przez przegląd szkicu do historii i wydruku](https://raw.githubusercontent.com/AlexDzien/desktop-report-generator/main/docs/images/campaign-report-workflow.png)](https://github.com/AlexDzien/desktop-report-generator#schemat-działania)
 
 ## Pozostałe realizacje
 
