@@ -42,6 +42,8 @@ I build business automation and full-stack tools for sales, marketing, and opera
 | [Automatyzacja dokumentów](https://github.com/AlexDzien/document-workflow-automation) | Generowanie DOCX i PDF z szablonów oraz kontrola zmian i układu | Studium przypadku procesu dokumentowego |
 | [Kalkulator nawierzchni](https://github.com/AlexDzien/surface-material-estimator) | Dobór systemu, oszacowanie zużycia materiału i zapytanie o wycenę | Studium przypadku prototypu |
 | [Prototypy CRM](https://github.com/AlexDzien/service-crm-prototypes) | Rozwój od statycznych widoków do aplikacji PHP z danymi klientów i szans sprzedaży | Studium przypadku i schemat SQL |
+| [WordPress — landing i wydajność](https://github.com/AlexDzien/wordpress-landing-performance) | Landing kampanii, formularz wyceny i poprawki techniczne | Studium przypadku wtyczki i schemat procesu |
+| [Serwisy inwestycji mieszkaniowych](https://github.com/AlexDzien/property-web-platforms) | Katalog lokali, wyszukiwanie i panele administracyjne PHP/SQLite | Studia przypadków czterech serwisów |
 
 **Technologie:** Python, FastAPI, TypeScript, React, Node.js, SQLite, REST, WebSocket, n8n, WordPress, Meta, SMTP/IMAP i integracje modeli AI.
 
@@ -50,6 +52,8 @@ I build business automation and full-stack tools for sales, marketing, and opera
 [![Sklep z konfiguratorem frontów, od wyboru wariantu do zamówienia testowego lub wyceny](https://raw.githubusercontent.com/AlexDzien/configurable-catalog-store/main/docs/images/catalog-order-and-quote.png)](https://github.com/AlexDzien/configurable-catalog-store#schemat-działania)
 
 [![Generator raportów, od formularza podsumowania kampanii przez przegląd szkicu do historii i wydruku](https://raw.githubusercontent.com/AlexDzien/desktop-report-generator/main/docs/images/campaign-report-workflow.png)](https://github.com/AlexDzien/desktop-report-generator#schemat-działania)
+
+[![WordPress — od kampanii do obsługi zapytania](https://raw.githubusercontent.com/AlexDzien/wordpress-landing-performance/main/docs/inquiry-flow.png)](https://github.com/AlexDzien/wordpress-landing-performance#schemat-działania)
 
 ## Pozostałe realizacje
 
